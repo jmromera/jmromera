@@ -80,6 +80,12 @@ I work across API design, code quality and production operations. I favour solut
 <tr><td><b>IA</b></td><td>
 <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Deepgram-STT-13EF93?style=flat-square" alt="Deepgram speech-to-text" />
+<img src="https://img.shields.io/badge/ElevenLabs-TTS-000000?style=flat-square&logo=elevenlabs&logoColor=white" alt="ElevenLabs text-to-speech" />
+<img src="https://img.shields.io/badge/OpenAI-gpt--image--1-412991?style=flat-square" alt="OpenAI gpt-image-1" />
+<img src="https://img.shields.io/badge/Suno-música-111111?style=flat-square" alt="Suno" />
+<img src="https://img.shields.io/badge/Higgsfield-imagen_y_vídeo-5B2EFF?style=flat-square" alt="Higgsfield" />
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </td></tr>
 </table>
 
