@@ -83,15 +83,6 @@ I work across API design, code quality and production operations. I favour solut
 </td></tr>
 </table>
 
-<br/><sub><b>Node.js</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" /><br/><sub><b>Git</b></sub></td>
-<td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="42" alt="GitLab" /><br/><sub><b>GitLab</b></sub></td>
-</tr>
-</table>
-</div>
-
 <br/>
 
 ## 🚀 Proyectos personales &nbsp;/&nbsp; Side projects
