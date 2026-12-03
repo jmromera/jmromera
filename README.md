@@ -93,6 +93,22 @@ I work across API design, code quality and production operations. I favour solut
 
 ## 🚀 Proyectos personales &nbsp;/&nbsp; Side projects
 
+### 🎛️ [Groovebox](https://github.com/jmromera/groovebox) &nbsp;<sub>· [▶️ tocar / play](https://jmromera.github.io/groovebox/)</sub>
+
+<p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tone.js-Web_Audio-F734D7?style=flat-square" alt="Tone.js + Web Audio" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" /></p>
+
+<a href="https://jmromera.github.io/groovebox/"><img src="https://raw.githubusercontent.com/jmromera/groovebox/main/docs/img/groovebox.png" width="520" alt="Groovebox: filas de pads de colores, knobs, panel de efectos, teclado y botón de grabar" /></a>
+
+**Una mesa de loops en el navegador en la que todo combina.** Enciendes pads de batería, bajo, acordes y melodía, tocas encima con el teclado y la percusión, grabas tu propio loop y lo pasas por un filtro de DJ. Todo va en La menor sobre Am – F – C – G, así que ninguna combinación desafina. No hay samples: cada sonido se sintetiza en el momento con **Tone.js**.
+
+- ⏱️ **Siempre a tiempo:** el paso actual sale de los ticks del transporte de audio, y cada cambio de pad entra justo al empezar el compás siguiente.
+- 🎼 **Patrones escritos como texto:** `x...x...` para la batería y grados relativos al acorde para lo demás; el parser los convierte en notas que encajan con la armonía.
+- 🔴 **Grabación con overdub:** graba 2 compases ajustados a semicorcheas y deja grabar encima sin perder la alineación.
+
+TypeScript sin framework, lógica musical probada con Vitest y publicación automática en GitHub Pages en cada push.
+
+> 🇬🇧 *A browser loop station where everything fits: trigger drum, bass, chord and melody patterns, play along on a keyboard and pads, record your own overdub loop and sweep a DJ filter. Every sound is synthesised live with Tone.js. [Play it here](https://jmromera.github.io/groovebox/).*
+
 ### 🔀 [Would You Merge This PR?](https://github.com/jmromera/would-you-merge-this-pr) &nbsp;<sub>· [▶️ jugar / play](https://jmromera.github.io/would-you-merge-this-pr/)</sub>
 
 <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" /></p>
