@@ -117,7 +117,7 @@ TypeScript sin framework, lógica musical probada con Vitest y publicación auto
 
 > 🇬🇧 *An interactive game that simulates a backend engineer's work week. Every decision quietly scores your technical judgment, risk management, collaboration and production survival. [Play it here](https://jmromera.github.io/would-you-merge-this-pr/).*
 
-### ☕ [WorkFlex](https://github.com/jmromera/work-flex) &nbsp;<sub>🔒 privado / private · [work-flex.es](https://work-flex.es) · [API docs](https://work-flex.es/api/docs)</sub>
+### ☕ [WorkFlex](https://github.com/jmromera/work-flex) &nbsp;<sub>🔒 publico / publico · [work-flex.es](https://work-flex.es) · [API docs](https://work-flex.es/api/docs)</sub>
 
 <p><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" /></p>
 
